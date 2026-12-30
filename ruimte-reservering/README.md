@@ -33,5 +33,13 @@ Elke reservering kan een optionele waarde voor **Agenda** krijgen. Filter de iCa
 
 Zonder deze parameter bevat de feed reserveringen uit alle agenda's.
 
+Je kunt de iCal-feed rechtstreeks in Donkey Mobile gebruiken door de feed-URL daar als agenda toe te voegen. Gebruik hiervoor de URL zonder filter, of de URL met `agenda`-parameter om alleen reserveringen uit een specifieke agenda te tonen.
+
+### Voorbeeldconfiguratie in Donkey Mobile
+
+Voeg de iCal-feed toe als externe agenda. In dit voorbeeld is de feed gefilterd op de agenda `Lichtbron`.
+
+![Voorbeeld van de iCal-feed als gekoppelde agenda in Donkey Mobile](donkey-mobile-agenda.png)
+
 ## Ondersteuning
 Voor vragen of problemen, neem contact op met de ontwikkelaar.
