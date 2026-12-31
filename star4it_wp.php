@@ -1,7 +1,7 @@
 <?php
 /*
 * Plugin Name: Star4It
-* Description: Star4It Wordpress components.
+* Description: DEPRECATED - Star4It Wordpress components.
 * Version: 2.1
 * Author: Sander Star
 * Author URI: https://sanderstar.wordpress.com
